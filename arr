@@ -10,5 +10,4 @@ class Codechef {
             int N = sc.nextInt();
             int K = sc.nextInt();
 
-            if (N <= 2 * K && N >= K) {
            
