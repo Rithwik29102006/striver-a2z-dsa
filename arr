@@ -8,6 +8,6 @@ class Codechef {
 
         for (int i = 0; i < T; i++) {
             int N = sc.nextInt();
-            int K = sc.nextInt();
+            
 
            
