@@ -6,7 +6,5 @@ class Codechef {
 
         int T = sc.nextInt();
 
-        for (int i = 0; i < T; i++) {
-            
 
            
